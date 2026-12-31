@@ -1,0 +1,25 @@
+body {
+  margin: 8px;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+  line-height: 1.4;
+  color: #000080;
+  background: #fff;
+}
+a { color: #00e; }
+a:visited { color: #800080; }
+img { max-width: 100%; height: auto; }
+
+/* Home page */
+header { text-align: center; font-weight: bold; }
+header h1 { margin: 0; font-size: 36px; line-height: 1.2; font-variant: small-caps; }
+header p { margin: 0 0 16px; font-size: 15px; }
+.links { margin: 20px 0 40px; padding-left: 7.5%; list-style-position: inside; }
+.links li { margin-bottom: 28px; }
+.links small { display: block; padding-left: 1.4em; font-size: 11px; }
+
+/* Resume and writing pages */
+main { max-width: 42em; margin: 0 auto; padding: 0 8px 2em; }
+main h1 { font-size: 28px; line-height: 1.2; }
+main h2 { font-size: 21px; margin-top: 1.6em; }
+main li { margin-bottom: 0.4em; }
